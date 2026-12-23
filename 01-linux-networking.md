@@ -24,5 +24,13 @@ chmod 600 ~/.ssh/id_ed25519
 chown -R user:group /path/to/dir
 ```
 
+## Users & Shells
+```bash
+sudo useradd -s /sbin/nologin <user>   # create user with non-interactive shell
+sudo usermod -s /sbin/nologin <user>   # change existing user's shell
+getent passwd <user>                   # verify user entry & login shell
+```
+
 ## Personal Notes & Gotchas (From Labs)
-- *(Add commands/mistakes you hit during KodeKloud Engineer tickets here)*
+- **Day 1 (100 Days of DevOps):** Always check `hostname` before running admin commands so you don't run them on `jump_host` instead of the target server (e.g., `ssh steve@stapp02`).
+- `/sbin/nologin` blocks interactive SSH/terminal login while still allowing service/backup accounts to run processes.
