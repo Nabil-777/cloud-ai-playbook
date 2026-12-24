@@ -24,6 +24,10 @@ Most developers watch 40 hours of video and forget 80% in 2 weeks. Follow these 
    - **30% Learning:** Watch lessons at 1.25x-1.5x speed.
    - **50% Labs:** Complete the KodeKloud interactive labs right after each video.
    - **20% Retention:** Solve **1 KodeKloud Engineer ticket** + write 5 bullet points in your `cloud-ai-playbook` cheat-sheet.
+5. **Daily 15-Min Oral + Technical Speaking Drill (FR + EN, Camera ON):** Coding is not the same as explaining out loud under pressure. Never memorize full scripts; use **4 bullet anchors** and speak out loud daily:
+   - **Pitch Drill (5 min/day for first 7 days, then weekly):** Record 60s FR + 60s EN on camera using 4 anchors (`1337 + SMI`, `ADS Backend`, `Transcendence Team`, `Cloud/AI Goal`), watch back, and do 1 cleaner take.
+   - **Feynman Lab Recap (5 min/day after every lab):** Close the screen and explain the lab out loud (60s FR + 60s EN): what was the problem, what did I do, and *why* does it work?
+   - **CV Tech Concept Drill (2x/week, Mon & Thu):** Explain 1 core CV concept out loud in 45s (FR + EN): `JWT`, `ORM/Prisma`, `WebSockets`, `Docker`, `SQL Joins/Indexes`, `REST API`.
 
 ---
 
@@ -135,6 +139,7 @@ flowchart LR
 | KodeKloud Engineer tickets | 3-5 tickets / week |
 | Friday review done (no new lessons) | 2 old labs redone from memory |
 | Cheat-sheet updated (`cloud-ai-playbook`) | 10-15 concise lines added |
+| Daily 15-min Oral + Tech Drills (FR + EN) | 5+ camera/voice takes / week |
 | GitHub commit on active project | At least 2 meaningful commits |
 
 ---
